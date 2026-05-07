@@ -1,0 +1,128 @@
+$icon: var(--CustomFont);
+
+$OpenSans: var(--OpenSans);
+// $fwOSRegular: normal;
+// $fwOSLight: 300;
+// $fwOSMedium: 500;
+// $fwOSSemiBold: 600;
+// $fwOSBold: bold;
+$fwOSExtraBold: 900;
+
+$BarlowC: var(--BarlowCondensed);
+$fwBCRegular: normal;
+$fwBCBold: bold;
+
+$AdobeHebrew: var(--AdobeHebrew);
+$fwAHRegular: normal;
+$fwAHBold: 600;
+
+$AdobeArabic: var(--AdobeArabic);
+
+//Colors
+$black: var(--black);
+$black-rgb: var(--black-rgb);
+$white: var(--white);
+$white-rgb: var(--white-rgb);
+$background: var(--background);
+$secondary: var(--secondary);
+$secondary-rgb: var(--secondary-rgb);
+$green-lt: var(--green-lt);
+$green-inactive: var(--green-inactive);
+$green-active: var(--green-active);
+$green: var(--green);
+$compass-greenBg: var(--compass-green);
+$greenBdr: var(--green-bdr);
+$greenVideo: var(--greenVideo);
+$greenVideo-rgb: var(--greenVideo-rgb);
+$green-bg: var(--green-bg);
+$brightGreen: var(--brightGreen);
+$darkBlue: var(--darkBlue);
+$purple: var(--purple);
+$purple-txt: var(--purple-txt);
+$lightTxt: var(--lightTxt);
+$dimTxt: var(--dimTxt);
+$lightOrange: var(--lightOrange);
+$orange: var(--orange);
+
+$shadow: rem(5) rem(5) 0
+  rgba(
+    $color: var(--black-rgb),
+    $alpha: 0.1,
+  );
+$shadowSpread: rem(0) rem(0) 16px
+  rgba(
+    $color: var(--black),
+    $alpha: 0.16,
+  );
+$blueGradient: linear-gradient(
+  0deg,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0.6,
+    )
+    0%,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0.2,
+    )
+    50%,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0,
+    )
+    100%
+);
+$darkBlueGradient: linear-gradient(
+  0deg,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 1,
+    )
+    0%,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0.2,
+    )
+    50%,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0,
+    )
+    100%
+);
+$greenGradTop: linear-gradient(
+  180deg,
+  rgba(
+      $color: var(--secondary-rgb),
+      $alpha: 1,
+    )
+    0%,
+  rgba(
+      $color: var(--secondary-rgb),
+      $alpha: 0.3,
+    )
+    50%,
+  rgba(
+      $color: var(--secondary-rgb),
+      $alpha: 0,
+    )
+    100%
+);
+$blueGradientTop: linear-gradient(
+  180deg,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 1,
+    )
+    0%,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0.2,
+    )
+    50%,
+  rgba(
+      $color: var(--blue-rgb),
+      $alpha: 0,
+    )
+    100%
+);

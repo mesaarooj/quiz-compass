@@ -1,0 +1,12 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.notFound {
+  p {
+    text-transform: uppercase;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: rem(10);
+  }
+}

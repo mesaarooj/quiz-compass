@@ -1,0 +1,66 @@
+.background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  &--grad {
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: top center;
+    }
+    &::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      inset: 0;
+      background: $secondary;
+      background: linear-gradient(
+        0deg,
+        rgba($color: $secondary-rgb, $alpha: 1) 0%,
+        rgba($color: $secondary-rgb, $alpha: 0.8) 35%,
+        rgba($color: $secondary-rgb, $alpha: 0) 70%
+      );
+    }
+  }
+  &--solid {
+    background: $green-bg;
+  }
+  &--blueGrad {
+    position: relative;
+
+    &:after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 50%;
+      background: $blueGradient;
+      z-index: -1;
+      pointer-events: none;
+    }
+  }
+}
+@media (min-width: 760px) {
+  .responsiveBg {
+    position: relative;
+    z-index: 1;
+    width: rem(154.334);
+    height: rem(236.126);
+    margin-right: rem(28.187);
+    pointer-events: all;
+  }
+  [dir='rtl'] {
+    .responsiveBg {
+      margin-right: 0;
+      margin-left: rem(28.187);
+    }
+  }
+}

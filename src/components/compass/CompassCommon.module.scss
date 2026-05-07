@@ -1,0 +1,105 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+.title {
+  margin-bottom: rem(25);
+  width: 100%;
+  text-align: center;
+
+  h1 {
+    font-size: rem(19);
+    max-width: rem(185);
+    text-transform: uppercase;
+    margin: 0 auto;
+    text-align: center;
+  }
+}
+.singleImage {
+  img {
+    object-fit: cover;
+    object-position: top center;
+  }
+}
+.spaced {
+  display: inline-flex;
+  justify-content: space-between;
+  flex-direction: column;
+  min-height: 77vh;
+}
+.multiChoiceAnswers {
+  text-align: center;
+  display: flex;
+  // max-height: calc(100vh - rem(107));
+  flex-direction: column;
+
+  .title {
+    margin-bottom: rem(20);
+  }
+  .balance {
+    margin-bottom: rem(10);
+    img {
+      width: 100%;
+      height: auto;
+      max-height: 300px;
+      object-fit: contain;
+    }
+  }
+}
+.answersContainer,
+.answerRow {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+}
+.answersWithImage {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: rem(35);
+}
+@media (min-width: 760px) {
+  .balance {
+    img {
+      width: rem(174.516);
+      height: auto;
+    }
+  }
+  .answerRow {
+    display: inline-flex;
+    flex-direction: row;
+    width: 100%;
+    flex-wrap: wrap;
+    column-gap: rem(10);
+    row-gap: rem(15);
+
+    div[class*='answerBox'] {
+      flex: 0 0 calc(50% - rem(10));
+      max-width: calc(50% - rem(10));
+      margin-bottom: 0;
+    }
+  }
+  .singleImage {
+    padding-bottom: rem(11.483);
+  }
+  .multiChoiceAnswers {
+    max-height: unset;
+  }
+  .multiChoiceAnswers .balance {
+    margin-bottom: rem(37.111);
+  }
+  .title {
+    width: 100%;
+    margin-bottom: rem(7.574);
+
+    h1 {
+      max-width: unset;
+      width: 100%;
+    }
+
+    &.titleSpacing {
+      margin-bottom: rem(30);
+    }
+  }
+}

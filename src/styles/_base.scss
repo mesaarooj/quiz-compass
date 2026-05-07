@@ -1,0 +1,76 @@
+:root {
+  font-size: 16px;
+  --black: #000000;
+  --black-rgb: 0, 0, 0;
+  --white: #ffffff;
+  --white-rgb: 255, 255, 255;
+  --background: #303030;
+  --secondary: #00a7b7;
+  --secondary-rgb: 0, 167, 183;
+  --green-lt: #b0d8ae;
+  --green: #9cce99;
+  --green-bdr: #a6d2a3;
+  --greenVideo: #abcda3;
+  --compass-green: #a6d2a2;
+  --greenVideo-rgb: 171, 205, 163;
+  --green-bg: #32b8c5;
+  --brightGreen: #4cc2cd;
+  --darkBlue: #25408f;
+  --purple: #857db4;
+  --purple-txt: #cfcbe1;
+  --lightTxt: #9cd9e0;
+  --dimTxt: #bce4e8;
+  --lightOrange: #f37471;
+  --orange: #f16465;
+  --green-inactive: #68c9d3;
+  --green-active: #b5e2e7;
+  --blue-rgb: 36, 65, 143;
+}
+
+// @media (min-width: 320px) {
+//   :root {
+//     font-size: 10px;
+//   }
+// }
+@media (min-width: 320px) and (max-width: 760px) {
+  :root {
+    // font-size: 16px;
+    font-size: 23px;
+  }
+}
+@media (min-width: 760px) {
+  :root {
+    // font-size: 16px;
+    font-size: 30px;
+  }
+}
+@media (min-width: 760px) and (max-width: 991px) {
+  :root {
+    font-size: 23px;
+  }
+}
+@media (min-width: 1200px) {
+  :root {
+    font-size: 34px;
+  }
+}
+@media (min-width: 1360px) {
+  :root {
+    font-size: 34px;
+  }
+}
+@media (min-height: 600px) and (max-width: 760px) {
+  :root {
+    font-size: 23px;
+  }
+}
+@media (min-height: 1050px) and (min-width: 760px) {
+  :root {
+    font-size: 40px;
+  }
+}
+// @media (max-height: 512px) and (max-width: 760px) {
+//   :root {
+//     font-size: 20px;
+//   }
+// }

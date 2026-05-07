@@ -1,0 +1,42 @@
+@import '@/styles/variables';
+@import '@/styles/rem';
+
+.timer {
+  width: rem(68.031);
+  height: rem(68.031);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  overflow: hidden;
+  opacity: 0;
+}
+
+.countdown {
+  width: rem(58.945);
+  height: rem(58.945);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+
+  .icon {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: rem(35);
+
+    &.caution {
+      left: rem(4);
+    }
+    &.x {
+      font-size: rem(28);
+    }
+  }
+}

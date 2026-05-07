@@ -1,0 +1,117 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.container {
+  justify-content: center;
+  align-items: center;
+
+  &::after {
+    display: none;
+  }
+}
+.continuePage {
+  text-align: center;
+  padding-inline: rem(20);
+
+  :global(.btn) {
+    height: auto;
+    padding: rem(13) rem(20);
+    font-size: rem(16);
+    position: relative;
+    text-transform: none;
+
+    &::before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      inset: 0;
+      opacity: 1;
+      border: 3px solid transparent;
+      border-image: url('/images/graphics/border-green.svg') 40% round;
+    }
+  }
+  h1 {
+    font-size: rem(32);
+    line-height: rem(37);
+    margin-bottom: rem(12);
+  }
+  h2 {
+    font-size: rem(15);
+    font-weight: $fwBCRegular;
+    margin-bottom: rem(18);
+  }
+}
+.iconHolder {
+  margin-bottom: rem(14);
+  i {
+    font-size: rem(63);
+  }
+}
+.backBtn {
+  display: inline-flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  color: $white;
+  text-decoration: none;
+  font-size: rem(13);
+  font-weight: $fwBCBold;
+  margin-top: rem(10);
+  cursor: pointer;
+  text-transform: uppercase;
+
+  .linkIcon {
+    width: rem(12.342);
+    height: rem(12.342);
+    background-color: $white;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: rem(4);
+
+    i {
+      font-size: rem(7.638);
+      transform: translateY(1px);
+      color: $secondary;
+    }
+  }
+}
+
+.compassWrapper {
+  margin-bottom: rem(13);
+}
+.compassContents {
+  text-align: center;
+
+  .details {
+    h1 {
+      font-size: rem(23);
+    }
+  }
+}
+@media (min-width: 760px) {
+  .container {
+    &::after {
+      display: block;
+    }
+  }
+  .continuePage {
+    width: 100%;
+
+    h2 {
+      margin-bottom: rem(26);
+    }
+    .backBtn {
+      margin-top: rem(28);
+    }
+    :global(.btn) {
+      font-size: rem(11);
+
+      &:before {
+        border-width: 6px;
+      }
+    }
+  }
+}

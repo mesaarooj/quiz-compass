@@ -1,0 +1,40 @@
+{
+  "name": "kompassen",
+  "version": "0.1.2",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@formatjs/intl-localematcher": "^0.4.0",
+    "@reduxjs/toolkit": "^1.9.5",
+    "bootstrap": "^5.2.3",
+    "eslint-config-next": "^13.5.2",
+    "gsap": "^3.11.5",
+    "lottie-web": "^5.12.2",
+    "negotiator": "^0.6.3",
+    "next": "^13.5.2",
+    "next-nprogress-bar": "^1.2.5",
+    "next-redux-wrapper": "^8.1.0",
+    "nextjs-progressbar": "^0.0.16",
+    "react": "^18.2.0",
+    "react-bootstrap": "^2.7.4",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.8.0",
+    "react-redux": "^8.1.1",
+    "react-share": "^4.4.1",
+    "sass": "^1.62.1",
+    "sharp": "^0.32.1",
+    "swr": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/negotiator": "^0.6.1",
+    "@types/node": "^20.3.2",
+    "@types/react": "^18.2.14",
+    "@types/react-dom": "^18.2.6",
+    "typescript": "^5.1.6"
+  }
+}

@@ -1,0 +1,20 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.divider {
+  position: relative;
+  height: rem(2);
+  width: 100%;
+  margin: rem(20) 0;
+
+  &::before {
+    content: ' ';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 100%;
+    width: 100%;
+    border-bottom: 1px dashed $white;
+  }
+}

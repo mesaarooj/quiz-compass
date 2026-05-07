@@ -1,0 +1,26 @@
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 1);
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(36, 65, 143, 0.7);
+  border-radius: 50px;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(36, 65, 143, 0.7);
+  border-radius: 50px;
+  overflow: hidden;
+}

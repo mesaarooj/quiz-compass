@@ -1,0 +1,55 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.answers {
+  background-color: $secondary;
+  padding: rem(0) rem(11);
+  max-width: 90vw;
+  padding-top: rem(36);
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 11;
+  height: 100vh;
+  transform: translateX(120%);
+  transition: all 0.3s ease-in-out;
+
+  &.open {
+    transform: translateX(0);
+  }
+  .closeBtn {
+    appearance: none;
+    border: none;
+    background-color: $secondary;
+    color: $white;
+    height: rem(36);
+    width: rem(36);
+    position: absolute;
+    top: 0;
+    left: rem(-16);
+    border-radius: rem(4);
+
+    i {
+      font-size: rem(20);
+    }
+  }
+}
+@media (min-width: 760px) {
+  .answers {
+    position: relative;
+    height: auto;
+    width: auto;
+    top: auto;
+    right: auto;
+    transform: translateX(0%);
+    max-width: unset;
+    padding-top: 0;
+    z-index: 1;
+    padding: 0;
+    background-color: transparent;
+
+    .closeBtn {
+      display: none;
+    }
+  }
+}

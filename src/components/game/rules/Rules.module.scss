@@ -1,0 +1,135 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+//TODO REmoce in prod
+.loading {
+  margin-top: rem(10);
+}
+.quizIntroPage {
+  .tempButton {
+    //TODO: Remove this temp btn in production
+    max-width: unset !important;
+    width: auto !important;
+    margin-bottom: rem(5);
+    font-size: rem(13);
+    white-space: pre-wrap;
+  }
+  :global(.btn) {
+    //TODO: make 0 in production
+    opacity: 1;
+  }
+  &.rtl {
+    :global(.dropup .dropdown-toggle::after) {
+      margin-left: 0;
+      margin-right: rem(5.68411);
+    }
+  }
+}
+.header {
+  text-align: center;
+  position: relative;
+  z-index: 4;
+  opacity: 0;
+
+  .numberBox {
+    width: rem(95);
+    height: rem(95);
+    border-radius: 50%;
+    border: rem(5) solid $white;
+    box-shadow: $shadow;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+
+    p {
+      font-size: rem(61.059);
+    }
+
+    &::before {
+      content: '';
+      position: absolute;
+      bottom: rem(-5);
+      height: rem(10);
+      width: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: $secondary;
+      z-index: -1;
+    }
+  }
+  .title {
+    background-color: $white;
+    height: auto;
+    min-height: rem(36);
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: rem(4.674);
+    padding-bottom: rem(4);
+    position: relative;
+    z-index: 2;
+    box-shadow: $shadow;
+
+    p {
+      font-size: rem(22.22);
+      color: $secondary;
+      padding: 0 rem(15);
+      position: relative;
+      text-transform: uppercase;
+    }
+  }
+}
+.rules {
+  opacity: 0;
+}
+
+.dropdownUp {
+  :global(.dropdown-menu) {
+    font-size: rem(12);
+    max-height: 50vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding: 0;
+  }
+}
+@media (min-width: 760px) {
+  .header {
+    .title {
+      p {
+        font-size: rem(23.272);
+      }
+    }
+  }
+  .quizIntroPage {
+    justify-content: center;
+    align-items: center;
+
+    :global(.btn) {
+      font-size: rem(10.19);
+      height: rem(19.255);
+      max-width: rem(94.442);
+      width: 100%;
+    }
+  }
+
+  .header {
+    .title {
+      max-width: unset;
+      display: inline-block;
+      width: auto;
+    }
+
+    .numberBox {
+      width: rem(102);
+      height: rem(102);
+
+      p {
+        font-size: rem(64.067);
+      }
+    }
+  }
+  .rules {
+    max-width: rem(186);
+    margin-inline: auto;
+  }
+}

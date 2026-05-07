@@ -1,0 +1,44 @@
+@import './rem';
+@import './variables';
+
+html,
+body {
+  display: inline-block;
+  width: 100%;
+}
+.wrapper {
+  width: 100%;
+  overflow-x: hidden;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  line-height: normal;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+a {
+  cursor: pointer;
+}
+button {
+  appearance: none;
+}
+input,
+button {
+  &:focus {
+    outline: none;
+  }
+}
+@media (min-width: 760px) {
+  main {
+    height: 100%;
+  }
+}

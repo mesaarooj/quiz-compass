@@ -1,0 +1,100 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.compassPageContainer {
+  padding-bottom: rem(60);
+}
+.currentPage {
+  position: fixed;
+  top: rem(5);
+  left: rem(5);
+  background: $green-bg;
+  width: rem(20.945);
+  height: rem(14);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  p {
+    font-size: rem(8);
+  }
+}
+
+.compassPage {
+  width: 100%;
+  flex: 1;
+  padding: 0 rem(7);
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+
+  :global(.background--grad::after) {
+    height: 100%;
+    background: rgb(0, 167, 183);
+    background: linear-gradient(
+      0deg,
+      rgb(0, 167, 183) 0%,
+      rgb(1, 167, 183) 15%,
+      rgba(0, 167, 183, 0) 40%,
+      rgba(0, 167, 183, 0) 64%,
+      rgb(0, 167, 183) 94%,
+      rgb(0, 167, 183) 100%
+    );
+  }
+}
+
+.pageContents {
+  position: relative;
+  width: 100%;
+
+  &:after {
+    content: '';
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    background-color: $secondary;
+    inset: 0;
+  }
+}
+
+@media (min-width: 760px) {
+  .pageContents {
+    max-width: rem(272.126);
+
+    &:after {
+      content: none;
+    }
+
+    .currentPage {
+      position: absolute;
+      top: rem(-23);
+      left: 0;
+    }
+  }
+  .rtl {
+    .pageContents {
+      .currentPage {
+        left: auto;
+        right: 0;
+      }
+    }
+  }
+
+  .compassPageContainer {
+    position: relative;
+    z-index: 1;
+
+    &:before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 60%;
+      z-index: -1;
+      background: $darkBlueGradient;
+    }
+  }
+}

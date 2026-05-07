@@ -1,0 +1,131 @@
+.btn {
+  border: none;
+  width: 100%;
+  max-width: rem(180);
+  min-height: 30px;
+  padding: rem(5) rem(8);
+  font-family: $BarlowC;
+  font-weight: $fwBCBold;
+  text-transform: uppercase;
+  font-size: rem(16);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: $white;
+  cursor: pointer;
+
+  transition: all 0.3s ease-in-out;
+
+  i {
+    font-size: rem(13);
+    margin-right: rem(4);
+    transition: transform 0.3s ease-in-out;
+  }
+
+  &:hover {
+    i {
+      animation-name: bounce;
+      animation-timing-function: ease-in-out;
+      animation-duration: 1s;
+      animation-iteration-count: infinite;
+    }
+  }
+  &--blue {
+    background-color: $darkBlue;
+
+    &:hover {
+      color: $darkBlue;
+      background-color: $white;
+    }
+  }
+  &--purple {
+    background-color: $purple;
+
+    &:hover {
+      color: $purple;
+      background-color: $white;
+    }
+  }
+  &--green {
+    background-color: $secondary;
+
+    &:hover {
+      color: $secondary;
+      background-color: $white;
+    }
+  }
+  &--lightGreen {
+    background-color: $green;
+
+    &:hover {
+      color: $green;
+      background-color: $white;
+    }
+  }
+  &--darkGreen {
+    background-color: $green-bg;
+
+    &:hover {
+      color: $green-bg;
+      background-color: $white;
+    }
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(rem(-0.5));
+  }
+  75% {
+    transform: translateX(rem(0.5));
+  }
+}
+@keyframes bounceRtl {
+  0%,
+  100% {
+    transform: translateX(0) scaleX(-1);
+  }
+  25% {
+    transform: translateX(rem(-0.5)) scaleX(-1);
+  }
+  75% {
+    transform: translateX(rem(0.5)) scaleX(-1);
+  }
+}
+
+[class*='rtl'] {
+  .btn {
+    i {
+      margin-right: 0;
+      margin-left: rem(4);
+      transform: translateX(0) scaleX(-1);
+    }
+    &:hover {
+      i {
+        animation-name: bounceRtl;
+      }
+    }
+  }
+  .dropdown-item {
+    text-align: right;
+  }
+}
+
+@media (min-width: 760px) {
+  .btn {
+    font-size: rem(8.394);
+    max-width: unset;
+    width: auto;
+    padding: 0 rem(7.37);
+    height: rem(16.359);
+
+    i {
+      font-size: rem(7);
+    }
+  }
+}

@@ -1,0 +1,106 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.animation {
+  position: absolute;
+  width: 100%;
+  height: auto;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.graphics {
+  position: absolute;
+  height: 100vh;
+  width: 100%;
+  z-index: -1;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+  inset: 0;
+}
+.bubbleContent {
+  padding-top: rem(50);
+}
+.bubbleContainer {
+  position: absolute;
+  // width: 100%;
+  // height: auto;
+  inset: 0;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding-inline: rem(20);
+  // min-height: 100vh;
+  // height: calc(100vh - rem(190));
+  padding-top: rem(80);
+  padding-bottom: rem(100);
+  background: linear-gradient(
+    0deg,
+    rgba(128, 121, 179, 1) 0%,
+    rgba(128, 121, 179, 1) 30%,
+    rgba(82, 138, 180, 1) 60%,
+    rgba(1, 167, 183, 1) 100%
+  );
+
+  .bubble {
+    display: inline-block;
+    position: relative;
+
+    &:before {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-bottom: none;
+      pointer-events: none;
+      border-inline: 2px solid $white;
+    }
+
+    h1 {
+      position: relative;
+      padding-inline: rem(20);
+      font-size: rem(21);
+      margin-bottom: 0;
+      top: auto;
+      left: auto;
+      right: auto;
+      bottom: auto;
+      padding-top: 0;
+      padding-block: rem(5);
+      max-width: 96%;
+    }
+    .bdrTop,
+    .bdrBtm {
+      position: absolute;
+    }
+    .bdrTop {
+      width: 100%;
+      height: auto;
+      bottom: 100%;
+      left: 0;
+    }
+    .bdrBtm {
+      width: 100%;
+      height: auto;
+      top: 100%;
+      left: 0;
+    }
+  }
+}
+
+@media (min-width: 760px) {
+  .graphics {
+    height: 100%;
+  }
+  .bubbleContainer {
+    min-height: rem(247);
+    position: relative;
+
+    .bubble h1 {
+      padding-inline: rem(12);
+      font-size: rem(13);
+    }
+  }
+}

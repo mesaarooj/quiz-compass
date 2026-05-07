@@ -1,0 +1,167 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.title {
+  margin-bottom: rem(5);
+
+  p {
+    font-size: rem(10);
+  }
+}
+.subTitle {
+  margin-top: rem(10);
+
+  p {
+    font-size: rem(10);
+  }
+}
+.customModal {
+  :global(.modal-body) {
+    justify-content: flex-end;
+    padding: rem(15);
+  }
+  :global(.modal-content) {
+    justify-content: flex-end;
+    border-radius: 0;
+    background-color: $secondary;
+  }
+
+  .closeBtn {
+    background-color: transparent;
+    border: none;
+    color: $white;
+    font-size: rem(13);
+    padding: 0;
+    position: absolute;
+    top: rem(5);
+    right: rem(5);
+    cursor: pointer;
+  }
+  .shareList {
+    pointer-events: none;
+    cursor: not-allowed;
+    display: inline-flex;
+    flex-direction: row;
+    column-gap: rem(5);
+    width: 100%;
+    justify-content: flex-start;
+    align-items: stretch;
+  }
+}
+.copyMsg {
+  width: 100%;
+  text-align: center;
+  margin-top: rem(15);
+
+  p {
+    font-size: rem(10);
+    font-weight: $fwBCRegular;
+  }
+}
+.copyContents {
+  display: inline-flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: stretch;
+  pointer-events: none;
+  cursor: not-allowed;
+
+  input {
+    font-size: rem(10);
+    // text-overflow: ellipsis;
+    flex: 1;
+  }
+  .copy {
+    border: none;
+    width: auto;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: rem(10);
+    text-transform: uppercase;
+    background: $purple;
+    color: $white;
+    padding-inline: rem(10);
+    margin-left: rem(10);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+
+    i {
+      color: $white;
+      font-size: rem(8);
+      margin-left: rem(5);
+      transition: all 0.3s ease-in-out;
+    }
+    &:hover {
+      background: $white;
+      color: $purple;
+
+      i {
+        color: $purple;
+      }
+    }
+  }
+}
+
+.rtlModal {
+  .closeBtn {
+    right: auto;
+    left: rem(5);
+  }
+  .copy {
+    margin-right: rem(10);
+    margin-left: 0;
+
+    i {
+      margin-left: 0;
+      margin-right: rem(5);
+    }
+  }
+}
+
+.iconContainer {
+  background: $purple;
+  color: $white;
+  text-decoration: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding-inline: rem(5);
+  min-width: rem(48);
+
+  i {
+    font-size: rem(20);
+  }
+}
+
+@media (min-width: 760px) {
+  .customModal {
+    .shareList {
+      .copy {
+        width: auto;
+        height: rem(30);
+
+        i {
+          font-size: rem(12);
+        }
+      }
+    }
+  }
+  .iconContainer {
+    background: $purple;
+    color: $white;
+    text-decoration: none;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding-inline: rem(5);
+    min-width: rem(30);
+
+    &.mobile {
+      display: none;
+    }
+    i {
+      font-size: rem(15);
+    }
+  }
+}

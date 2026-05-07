@@ -1,0 +1,101 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.compassContents {
+  text-align: center;
+  width: 100%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 rem(19);
+}
+
+.details {
+  text-align: center;
+  margin-bottom: rem(2);
+
+  .compassContainer {
+    margin-bottom: rem(4);
+  }
+  h1 {
+    font-size: rem(23);
+    margin-bottom: rem(1);
+  }
+  h2 {
+    font-size: rem(11);
+    margin-bottom: rem(1);
+  }
+  p {
+    font-size: rem(11);
+    font-weight: $fwBCRegular;
+  }
+  .note {
+    margin-top: rem(9);
+    margin-bottom: rem(17);
+
+    p {
+      font-size: rem(9);
+
+      strong {
+        font-weight: $fwBCBold;
+      }
+    }
+  }
+}
+.compassWrapper {
+  display: inline-block;
+  width: rem(190);
+  margin-bottom: rem(1);
+}
+@media (min-width: 760px) {
+  .compassContents {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+  }
+  .compassWrapper {
+    width: rem(200);
+    margin-right: rem(53.072);
+
+    :global(div[class*='compassContainer']) {
+      width: rem(212);
+      height: rem(212);
+    }
+  }
+  .details {
+    text-align: left;
+    max-width: rem(194.96);
+
+    h1 {
+      font-size: rem(23);
+      margin-bottom: rem(3);
+    }
+    h2,
+    p {
+      font-size: rem(10);
+    }
+    .note p {
+      font-size: rem(9);
+    }
+    a {
+      font-size: rem(10.19);
+      height: rem(19.255);
+      padding-inline: rem(17.814);
+    }
+    .note {
+      margin-bottom: rem(18);
+    }
+  }
+
+  .rtl {
+    .compassWrapper {
+      margin-right: 0;
+      margin-left: rem(53.072);
+    }
+    .details {
+      text-align: right;
+    }
+  }
+}

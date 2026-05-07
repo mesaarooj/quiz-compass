@@ -1,0 +1,155 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+.infoDropdown {
+  button {
+    background-color: transparent;
+    appearance: none;
+    padding: 0;
+    height: 100%;
+    margin: 0;
+
+    i {
+      animation: none !important;
+      font-size: rem(13);
+      margin-right: 0;
+    }
+
+    &::after {
+      content: none;
+    }
+  }
+  .header {
+    padding: rem(20) rem(15) rem(0);
+  }
+  .info {
+    width: rem(30);
+    background-color: $brightGreen;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: rem(4);
+    height: 100%;
+    position: relative;
+    z-index: 9999;
+
+    i {
+      font-size: rem(13);
+    }
+    &:before {
+      content: '';
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: rem(15) rem(15) 0 rem(15);
+      border-color: $brightGreen transparent transparent transparent;
+      z-index: 9999;
+      display: none;
+    }
+  }
+  &:global(.show) {
+    .info:before {
+      display: block;
+    }
+  }
+  .item {
+    width: 100%;
+    color: $white;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-bottom: 6px;
+
+    i {
+      padding-top: rem(5);
+
+      &:global(.icon-list) {
+        font-size: rem(12);
+      }
+    }
+    p {
+      width: 100%;
+      white-space: pre-wrap;
+      font-size: rem(15);
+      font-weight: $fwBCRegular;
+      padding-left: rem(5);
+
+      b {
+        font-weight: $fwBCBold;
+      }
+    }
+  }
+  .menu {
+    width: 80vw;
+    border: none;
+    box-shadow: none;
+    background-color: $purple;
+    padding-block: 0;
+    box-shadow: 5px 0px 5px rgba(0, 0, 0, 0.4);
+  }
+  .close {
+    width: 100%;
+    margin-top: rem(15);
+    margin-bottom: rem(10);
+    text-align: right;
+    cursor: pointer;
+
+    p {
+      color: $white;
+      font-size: rem(8.637);
+      text-transform: uppercase;
+      font-weight: $fwBCRegular;
+
+      i {
+        margin-right: rem(3);
+      }
+    }
+  }
+}
+.rtl {
+  &.infoDropdown {
+    button {
+      i {
+        margin-left: 0;
+      }
+    }
+    .info {
+      margin-left: rem(4);
+      margin-right: 0;
+      transform: scaleX(-1);
+
+      &:before {
+        border-width: rem(15) rem(15) 0 rem(15);
+      }
+    }
+    .item {
+      text-align: right;
+
+      p {
+        padding-right: rem(5);
+        padding-left: rem(0);
+      }
+    }
+
+    .close {
+      text-align: left;
+
+      p {
+        i {
+          margin-right: rem(3);
+        }
+      }
+    }
+  }
+}
+@media (min-width: 760px) {
+  .infoDropdown .menu {
+    width: rem(172);
+  }
+}

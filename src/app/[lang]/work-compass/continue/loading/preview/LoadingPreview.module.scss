@@ -1,0 +1,21 @@
+@import '@/styles/rem';
+
+.loadingContainer {
+  text-align: center;
+}
+.loadingMsg {
+  margin-top: rem(27);
+
+  p {
+    font-size: rem(23);
+  }
+}
+.lottie {
+  width: rem(190);
+}
+
+@media (min-width: 760px) {
+  .lottie {
+    width: rem(200);
+  }
+}

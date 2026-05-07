@@ -1,0 +1,183 @@
+@import '@/styles/rem';
+@import '@/styles/variables';
+
+/* Customize the label (the container) */
+.container {
+  display: block;
+  position: relative;
+  padding-left: rem(24.728);
+  margin-bottom: rem(12);
+  cursor: pointer;
+  font-size: rem(13);
+  font-weight: $fwBCBold;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  .label {
+    display: inline-block;
+    word-break: break-word;
+    text-transform: uppercase;
+  }
+}
+.loadingContainer {
+  width: 100%;
+  max-width: rem(70);
+  height: 40px;
+  padding: rem(5) rem(8);
+  margin-top: rem(17);
+  overflow: hidden;
+}
+
+/* Hide the browser's default checkbox */
+.container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+/* Create a custom checkbox */
+.checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: rem(18.728);
+  width: rem(18.728);
+  border: rem(2) solid $white;
+  border-radius: 50%;
+}
+
+/* On mouse-over, add a grey background color */
+// .container:hover input ~ .checkmark {
+//   background-color: $white;
+// }
+
+/* When the checkbox is checked, add a blue background */
+.container input:checked ~ .checkmark {
+  background-color: $green;
+  border-color: $green;
+}
+
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkmark:after {
+  content: '';
+  position: absolute;
+  display: none;
+}
+
+/* Show the checkmark when checked */
+.container input:checked ~ .checkmark:after {
+  display: block;
+}
+
+/* Style the checkmark/indicator */
+.container .checkmark:after {
+  top: 45%;
+  left: 50%;
+  width: rem(7);
+  height: rem(11);
+  border: solid white;
+  border-width: 0 rem(3) rem(3) 0;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.button {
+  margin-top: rem(17);
+  margin-bottom: rem(10);
+}
+
+.description {
+  display: inline-block;
+  width: 100%;
+  font-size: rem(8);
+  font-weight: $fwBCRegular;
+  word-break: break-work;
+
+  &:empty {
+    display: none;
+  }
+}
+// .options {
+//   overflow-y: auto;
+//   overflow-x: hidden;
+//   max-height: rem(322);
+// }
+.formWrapper {
+  overflow-y: auto;
+  max-height: calc(100vh - rem(30));
+}
+
+.rtl {
+  .options {
+    max-width: rem(200);
+    min-width: rem(200);
+  }
+  .container {
+    padding-right: rem(24.728);
+    padding-left: 0;
+    text-align: right;
+  }
+  .checkmark {
+    left: auto;
+    right: 0;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 760px) {
+  .description {
+    font-size: rem(10);
+  }
+  .options {
+    max-width: rem(200);
+  }
+}
+@media (min-width: 760px) {
+  .formWrapper {
+    max-height: unset;
+    padding-top: rem(24);
+    // padding-top: 0;
+  }
+  .container {
+    // font-size: rem(8);
+    font-size: rem(9.397);
+    padding-left: rem(15);
+    margin-bottom: rem(6);
+    max-width: rem(120);
+    min-width: rem(120);
+
+    .checkmark:after {
+      width: rem(4);
+      height: rem(7);
+      border-width: 0 rem(2) rem(2) 0;
+      top: 43%;
+      left: 53%;
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+  }
+  .checkmark {
+    height: rem(11.732);
+    width: rem(11.732);
+    border: rem(1) solid $white;
+  }
+  .button {
+    margin-top: rem(15);
+  }
+
+  .rtl {
+    .options {
+      max-width: rem(120);
+      min-width: rem(120);
+    }
+    .container {
+      padding-right: rem(15);
+      padding-left: 0;
+      text-align: right;
+    }
+    .checkmark {
+      left: auto;
+      right: 0;
+    }
+  }
+}
